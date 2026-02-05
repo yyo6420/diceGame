@@ -12,21 +12,31 @@
 
     <main class="gameField">
 
-        <nav class="scoreArea">
+        <div class="turnArea">
+
+            <h2>עכשיו תור של:</h2>
+
+        </div>
+
+        <div class="scoreArea">
 
             <div class="playerScore playerAScore">
 
-                <h2 class="score">0</h2>
+                <p class="playerScoreNane">A</p>
+
+                <h2 class="score" id="scoreA">0</h2>
 
             </div>
 
             <div class="playerScore playerBScore">
 
-                <h2 class="score">0</h2>
+                <p class="playerScoreNane">B</p>
+
+                <h2 class="score" id="scoreB">0</h2>
 
             </div>
 
-        </nav>
+        </div>
 
         <div class="diceArea">
 
@@ -37,7 +47,7 @@
 
         <div class="buttonArae">
 
-            <button class="gameButton" id="roll">הטל קוביה</button>
+            <button class="gameButton" id="roll" onclick="rollDice()">הטל קוביה</button>
 
             <button class="gameButton" id="skip">העבר תור</button>
 
@@ -46,5 +56,7 @@
     </main>
 
 </body>
+
+<script src="index.js"></script>
 
 </html>

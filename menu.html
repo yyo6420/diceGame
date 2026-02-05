@@ -2,23 +2,32 @@
 <html>
 
 <head>
+
     <title>משחק הטלת קוביות</title>
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body class="gameContainer">
 
     <main class="menu">
 
-        <h1 class="gameTitle">משחק הטלת קוביות</h1>
+        <h1 class="gameTitle"> 🎲 משחק הטלת קוביות</h1>
 
         <pre class="gameRules">מטרת המשחק:
 להטיל קוביות עד משגיעים לכמות ניקוד מסוימת
 </pre>
-        <label for="numberInput">נא להכניס יעד:</label>
-        <input class="numberInput" type="number" min="50" max="500">
 
-        <button class="startGame" onclick="window.location.href='game.html'">התחל משחק</button>
+        <p class="inputText">נא להכניס יעד:</p>
+
+        <div>
+            <input class="numberInput" type="number" min="50" max="500">
+        </div>
+
+        <div class="buttonArae">
+            <button class="gameButton" id="startGame" onclick="window.location.href='game.html'">התחל משחק</button>
+        </div>
+
     </main>
 
 </body>
